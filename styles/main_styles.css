@@ -27,15 +27,17 @@ aside{
 ul {
     margin-left: 30px;
     font-size: 25px;
+    display: inline-block;
 }
 h2{
  margin-left: 30px;
+ padding-bottom: 10px;
 }
 li.Relacionados{
- padding-bottom: 5px;
+ padding-bottom: 7px;
 }
-li:hover{
-    transition: 0.3s;
+li.Relacionados:hover{
+    transition: 0.5s;
     color: gray;
 }
 aside{
@@ -44,7 +46,33 @@ aside{
    
     width:350px;
 }
-ul{
-    display: inline-block;
+ul.cima{
+ display: block;
+}
+li.lista_cima::marker{
+    color: lightblue;
+}
+nav{
+ padding-top: 25px;
+display: flex;
+justify-content: center;
+gap: 25px;
+font-size: 25px;
 
 }
+nav > p:hover{
+    transition: 0.5s;
+    color: blue;
+}
+
+div.topo{
+    color: white;
+    gap: 15px;
+    justify-content: start;
+    display: flex;
+    background-color: black;
+    height: 30px;
+    width: 100%;
+    
+}
+
